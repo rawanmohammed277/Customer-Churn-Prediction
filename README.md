@@ -1,11 +1,12 @@
-📉 **Predicting Churn Before It Happens!** 🚀
+# Customer Churn Prediction – Logistic Regression & Random Forest (Member 4)
 
-An intelligent Machine Learning project designed to identify customers who are likely to leave a service before they actually do.
+## Deliverables
+- `models/logistic_regression_model.pkl`
+- `models/random_forest_model.pkl`
+- `results/model_evaluation_results.csv`
+- `results/predictions_probabilities.csv`
 
-Using **Logistic Regression, Random Forest, and XGBoost**, this project analyzes customer behavior and service patterns to predict churn, helping businesses understand customer risks, improve retention strategies, and make smarter data-driven decisions.
-
-📊 **Dataset:** Telco Customer Churn  
-🤖 **Algorithms:** Logistic Regression | Random Forest | XGBoost  
-🎯 **Goal:** Turn customer data into actionable insights and prevent customer loss!
-
-Because keeping a customer is just as important as gaining a new one! 💡
+## Run
+```bash
+pip install pandas numpy scikit-learn joblib
+python train_models.py
